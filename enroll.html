@@ -46,22 +46,102 @@
 </nav>    
 
   <!-- MAIN -->
-<nav class="d-flex justify-content-center align-items-center text-center"
-  style="background-image: url('https://d2nnykqiaju69u.cloudfront.net/photos/Pat/ob%20montessori%20center%20new%20design/ob%20montessori%20center%20primary.jpg'); 
-  height: 81vh; 
-  background-size: cover; 
+<div class="d-flex justify-content-center align-items-center text-center pb-5"
+  style="background-image: url('https://d2nnykqiaju69u.cloudfront.net/photos/Pat/ob%20montessori%20center%20new%20design/ob%20montessori%20center%20primary.jpg');
+  min-height: 81vh;
+  background-size: cover;
   background-position: center;">
   <!-- CONTAINER -->
-  <nav class="bg-white text-warning p-4 p-md-5" style="max-width: 600px; width: 90%;">
-    <h2 class="mb-3">Enrollment</h2>
-    <p class="text-dark mb-4">At O.B. Montessori Center, we are ready to help you with a smooth admission and enrollment experience for you and your child.</p>
-    <p class="text-dark mb-4">Click the link below for our admission requirements to join our community today.</p>
-<a href="https://obmontessori.edu.ph/casa-requirements-greenhills">Casa</a>
-<br>
-<a href="https://obmontessori.edu.ph/grade1to5-requirements-greenhills">Grades 1 to 5</a>
-<br>
-<a href="https://obmontessori.edu.ph/grades6to11-requirements-greenhills">Grades 6 to 11</a>
-  </div>
+<div class="bg-white text-dark text-start p-3 m-5 rounded shadow" style="max-width: 600px; width: 90%;">
+<h2 class="text-warning mb-3">Enrollment Form</h2>
+<form>
+    <fieldset>
+
+<!-- STUDENT -->
+            <legend class="text-primary section-title">Student Information</legend>
+
+<div class="form-group">
+                    <label for="fname">Student Name:</label>
+                    <input id="fname" type="text">
+</div>
+
+<div class="form-group">
+                    <label for="addr">Student's Home Address:</label>
+                    <input id="addr" type="text">
+</div>
+
+<div class="form-group">
+                    <label for="gender">Gender:</label>
+<div>
+                        <input type="radio" name="crust">
+                        <label>Male</label>
+                        <input type="radio" name="crust">
+                        <label>Female</label>
+</div>
+
+<div class="form-group">
+                    <label for="date">Birth Date:</label>
+                    <textarea placeholder="mm/dd/yyyy" name="date" id="date" rows="1"></textarea>
+</div>
+
+<div class="form-group">
+                    <label for="tel-no">Contact Number:</label>
+                    <input id="tel-no" type="tel">
+</div>
+
+<div class="form-group">
+                    <label for="email-addr">Email:</label>
+                    <input id="email-addr" type="email">
+</div>
+
+<!-- PARENT/GUARDIAN -->
+                <legend class="text-success section-title">Parent/Guardian Information</legend>
+
+<div class="form-group">
+                    <label for="parent-name">Parent/Guardian Name:</label>
+                    <input id="parent-name" type="text">
+</div>
+
+<div class="form-group">
+                    <label for="relationship">Relationship to student:</label>
+                    <textarea placeholder="Ex. Father/Mother/Legal Guardian" name="relationship" id="relationship" rows="1"></textarea>
+</div>
+
+<div class="form-group">
+                    <label for="parent-tel">Contact Number:</label>
+                    <input id="parent-tel" type="tel">
+</div>
+
+<div class="form-group">
+                    <label for="parent-email">Email:</label>
+                    <input id="parent-email" type="email">
+</div>
+
+<!-- ACADEMIC -->
+                <legend class="text-danger section-title">Academic Information</legend>
+
+<div class="form-group">
+                    <label for="grade">Grade applying for:</label>
+                    <textarea placeholder="Ex. Casa, Primary, Intermediate, etc." name="grade" id="grade" rows="1"></textarea>
+</div>
+
+<div class="form-group">
+                    <label for="school">Previous School (if applicable):</label>
+                    <textarea placeholder="Full name of school." name="school" id="school" rows="1"></textarea>
+</div>
+
+ <div class="form-group">
+                    <label for="request">Additional Comments or Questions:</label>
+                    <textarea name="delreq" id="request" rows="2"></textarea>
+</div>
+
+        </fieldset>
+
+            <input type="submit" value="SUBMIT" class="button">
+
+        </form>
+    </div>
+</div>
 
 <!-- FOOTER-SECTION -->
 <div class="footer p-3">
